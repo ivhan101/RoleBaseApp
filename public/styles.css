@@ -1,0 +1,41 @@
+/* Page visibility */
+.page { display: none; }
+.page.active { display: block; }
+
+/* Authentication visibility toggles */
+body.not-authenticated .role-logged-in { display: none; }
+body.authenticated .role-logged-out { display: none; }
+
+/* Admin links */
+.role-admin { display: none; }
+body.is-admin .role-admin { display: block; }
+
+/* Small UI tweaks */
+.card { box-shadow: 0 0.125rem 0.25rem rgba(0,0,0,0.03); }
+.table-responsive { margin-top: 0.25rem; }
+.modal .form-label { font-weight: 500; }
+.btn + .btn { margin-left: 0.25rem; }
+
+/* Navbar tweaks to match design */
+.navbar-brand { font-weight: 600; letter-spacing: 0.2px; }
+.navbar { padding: 0.6rem 1rem; }
+.navbar .nav-link { color: rgba(255,255,255,0.9); }
+.navbar .nav-link:hover, .navbar .nav-link:focus { color: #fff; }
+.dropdown-menu { min-width: 200px; }
+.dropdown-menu .dropdown-item.text-danger { color: #d9534f; }
+.dropdown-menu .dropdown-item.text-danger:hover { background-color: rgba(217,83,79,0.08); }
+
+/* Departments */
+.edit-dept { margin-right: 0.25rem; }
+.delete-dept { margin-left: 0.25rem; }
+
+/* Accounts */
+.reset-acc { margin-right: 0.25rem; }
+.edit-acc { margin-right: 0.25rem; }
+
+/* Requests */
+.request-item input { max-width: none; }
+.request-item .remove-item { width: 38px; }
+
+
+.edit-dept { margin-right: 0.25rem; }
