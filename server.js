@@ -8,9 +8,9 @@ const app = express();
 const PORT = 3000;
 const SECRET_KEY = '123456789';
 
-app.use(cors({
-  origin: ['http://localhost:5500'], // Live Server
-}));
+// Allow all origins during development (simpler local dev). If you want to
+// restrict origins, update this to an array of allowed origins.
+app.use(cors());
 
 app.use(express.json());
 

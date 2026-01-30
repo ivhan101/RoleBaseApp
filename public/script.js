@@ -8,8 +8,8 @@ const loginPw = document.getElementById('loginPw');
 const loginError = document.getElementById('loginError');
 
 const registerForm = document.getElementById('registerForm');
-const regUsername = document.getElementById('regUsername');
-const regPassword = document.getElementById('regPassword');
+const regEmail = document.getElementById('regEmail');
+const regPw = document.getElementById('regPw');
 const registerError = document.getElementById('registerError');
 
 const logoutBtn = document.getElementById('logoutBtn');
@@ -63,11 +63,11 @@ registerForm.addEventListener('submit', async e => {
     const res = await fetch(`${API_BASE}/api/register`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        username: regUsername.value,
-        password: regPassword.value,
-        role: 'user'
-      })
+        body: JSON.stringify({
+          username: regEmail.value,
+          password: regPw.value,
+          role: 'user'
+        })
     });
 
     const data = await res.json();
